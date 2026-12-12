@@ -1,0 +1,40 @@
+{
+  "name": "elevate-job-portal",
+  "version": "1.0.0",
+  "description": "Elevate Workforce Solutions — job discovery and recruitment",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "db:init": "node scripts/init.js",
+    "db:seed": "node scripts/seed.js",
+    "admin:create": "node scripts/admin.js",
+    "test": "node --test --test-concurrency=1 tests/validation.test.js tests/portal.test.js",
+    "test:browser": "node tests/browser.js",
+    "format": "prettier --write \"**/*.{js,css}\"",
+    "env:init": "node scripts/env.js"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^6.7.2",
+    "bcrypt": "^6.0.0",
+    "compression": "^1.8.2",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "express-session": "^1.19.0",
+    "helmet": "^8.3.1",
+    "multer": "^2.5.0",
+    "mysql2": "^3.26.6",
+    "nodemailer": "^10.6.6",
+    "pdf-lib": "^1.17.1",
+    "sharp": "^0.34.5"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0",
+    "prettier": "3.10.2"
+  }
+}

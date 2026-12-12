@@ -1,0 +1,17 @@
+import { Router } from 'express';
+import * as c from '../controllers/publicController.js';
+import { limit } from '../middleware/security.js';
+const router = Router();
+router.get('/session', c.sessionInfo);
+router.get('/home', c.home);
+router.get('/jobs', c.jobs);
+router.get('/jobs/:id', c.job);
+router.get('/suggestions', limit(180, 1), c.suggestions);
+router.get('/companies', c.companies);
+router.get('/companies/:id', c.company);
+router.get('/articles', c.articles);
+router.get('/articles/:id', c.article);
+router.post('/newsletter', limit(12), c.newsletter);
+router.post('/unsubscribe', limit(12), c.unsubscribe);
+router.post('/contact', limit(10), c.contact);
+export default router;

@@ -1,0 +1,21 @@
+# Optional local MySQL service only. Node and VS Code run on the host machine.
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: ${DB_NAME:-elevate_portal}
+      MYSQL_USER: ${DB_USER:-elevate}
+      MYSQL_PASSWORD: ${DB_PASSWORD:?Run npm run env:init first}
+      MYSQL_RANDOM_ROOT_PASSWORD: 'yes'
+    ports:
+      - '127.0.0.1:${DB_PORT:-3306}:3306'
+    volumes:
+      - elevate-db:/var/lib/mysql
+    healthcheck:
+      test: ['CMD-SHELL', 'mysqladmin ping --host=127.0.0.1 --silent']
+      interval: 5s
+      timeout: 4s
+      retries: 20
+      start_period: 10s
+volumes:
+  elevate-db:

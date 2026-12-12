@@ -1,0 +1,40 @@
+<section class="page-intro job-intro">
+  <div class="container">
+    <h1>Find Jobs</h1>
+    {{search}}
+  </div>
+</section>
+<div class="container jobs-layout section-space">
+  <aside class="filter-box card">
+    <div class="section-head">
+      <h2>Filters</h2>
+      <a href="/jobs" class="text-link">Clear all</a>
+    </div>
+    <button
+      id="filters-toggle"
+      aria-controls="filters"
+      aria-expanded="false"
+      class="btn btn-outline"
+      type="button"
+    >
+      <i class="fa-solid fa-sliders"></i>
+      Filters
+    </button>
+    <div id="filters" class="stack"></div>
+  </aside>
+  <section class="results" aria-live="polite">
+    <div class="row results-head">
+      <h2 id="result-count">Job openings</h2>
+      <label class="sort-control">
+        Sort by:
+        <select id="sort" name="sort" form="job-search">
+          <option value="">Newest first</option>
+          <option value="salary">Highest salary</option>
+          <option value="deadline">Closing soon</option>
+        </select>
+      </label>
+    </div>
+    <div class="tags" id="active-filters"></div>
+    <div id="job-results"><span class="loader" aria-label="Loading jobs"></span></div>
+  </section>
+</div>

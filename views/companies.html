@@ -1,0 +1,25 @@
+<section class="page-intro">
+  <div class="container">
+    <h1>Explore Companies</h1>
+    <p>Meet the people hiring for your next career move.</p>
+    <form class="directory-search" method="get" action="/companies">
+      <label class="text-search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input
+          class="control"
+          name="q"
+          aria-label="Company or location"
+          placeholder="Company name or location"
+          maxlength="100"
+        />
+      </label>
+      <select class="control" aria-label="Industry" name="industry">
+        <option value="">All industries</option>
+      </select>
+      <button class="btn" type="submit">Search</button>
+    </form>
+  </div>
+</section>
+<section class="container section-space" id="company-results">
+  <span class="loader" aria-label="Loading companies"></span>
+</section>

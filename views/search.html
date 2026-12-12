@@ -1,0 +1,45 @@
+<form role="search" class="job-search" id="job-search" action="/jobs" method="get" autocomplete="off">
+  <div class="search-field">
+    <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="7.4" />
+      <path d="m16.2 16.2 5.1 5.1" />
+    </svg>
+    <input
+      name="q"
+      placeholder="Job title or keyword"
+      aria-label="Job title or keyword"
+      aria-controls="job-suggestions"
+      aria-expanded="false"
+      role="combobox"
+      maxlength="100"
+    />
+    <div class="suggestions" role="listbox" id="job-suggestions" hidden></div>
+  </div>
+  <div class="search-field">
+    <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M20 10c0 5.7-8 12-8 12S4 15.7 4 10a8 8 0 1 1 16 0z" />
+      <circle cx="12" cy="10" r="2.7" />
+    </svg>
+    <input
+      name="location"
+      placeholder="Location"
+      aria-label="Location"
+      aria-controls="location-suggestions"
+      aria-expanded="false"
+      role="combobox"
+      maxlength="100"
+    />
+    <div class="suggestions" role="listbox" id="location-suggestions" hidden></div>
+  </div>
+  <div class="search-field select-field">
+    <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true">
+      <rect x="2" y="7" width="20" height="14" rx="2.5" />
+      <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M2.5 12.5a26 26 0 0 0 19 0M12 13v2" />
+    </svg>
+    <select name="category" aria-label="Job category">
+      <option value="">All Categories</option>
+    </select>
+    <svg class="line-icon chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+  </div>
+  <button type="submit" class="btn">Search Jobs</button>
+</form>

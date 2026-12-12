@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta
+      name="description"
+      content="Find work you love with Elevate Workforce Solutions. Search jobs, connect with verified employers, and manage your next career move."
+    />
+    <title>{{title}} | Elevate Workforce Solutions</title>
+    <link rel="icon" href="/images/elevate.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/vendor/fa/css/all.min.css" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/dashboard.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+    <script type="module" src="/js/main.js"></script>
+  </head>
+  <body data-page="{{page}}" class="{{class}}">
+    <a class="skip" href="#main">Skip to content</a>
+    <header id="site-header">
+      <div class="container header-row">
+        <a href="/" class="wordmark" aria-label="Elevate Workforce Solutions home">
+          <img src="/images/elevate.svg" alt="" width="45" height="44" />
+          <span>
+            Elevate
+            <small>Workforce Solutions</small>
+          </span>
+        </a>
+        <nav class="top-links" id="top-links" aria-label="Main">
+          <a href="/">Home</a>
+          <a href="/jobs">Find Jobs</a>
+          <a href="/companies">Companies</a>
+          <a href="/career-advice">Career Advice</a>
+          <a href="/about">About Us</a>
+          <a href="/contact">Contact</a>
+        </nav>
+        <div class="account-links" id="account-links">
+          <a href="/login" class="login-link">Login</a>
+          <a class="btn btn-outline" href="/register">Register</a>
+          <a class="btn post-job" href="/login?role=employer&amp;next=/dashboard/post">
+            <i class="fa-solid fa-plus" aria-hidden="true"></i>
+            Post a Job
+          </a>
+        </div>
+        <button
+          type="button"
+          class="icon-button hamburger"
+          aria-label="Open navigation"
+          aria-controls="top-links"
+          aria-expanded="false"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </header>
+    <main id="main">{{content}}</main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-cols">
+          <div class="footer-brand">
+            <a href="/" class="wordmark">
+              <img src="/images/elevate.svg" alt="" width="45" height="44" />
+              <span>
+                Elevate
+                <small>Workforce Solutions</small>
+              </span>
+            </a>
+            <p>Connecting talented people with great companies, one opportunity at a time.</p>
+            <div class="socials" id="socials" aria-label="Social links"></div>
+          </div>
+          <div>
+            <h3>Quick links</h3>
+            <a href="/jobs">Find jobs</a>
+            <a href="/companies">Companies</a>
+            <a href="/career-advice">Career advice</a>
+            <a href="/about">About us</a>
+            <a href="/contact">Contact us</a>
+          </div>
+          <div>
+            <h3>Job categories</h3>
+            <div id="footer-categories"></div>
+          </div>
+          <div>
+            <h3>For employers</h3>
+            <a href="/register?role=employer">Register a company</a>
+            <a href="/dashboard/post">Post a job</a>
+            <a href="/dashboard/jobs">Manage jobs</a>
+            <a href="/dashboard/applications">Review applications</a>
+            <a href="/login?role=employer">Employer login</a>
+          </div>
+          <div>
+            <h3>Get in touch</h3>
+            <div id="footer-contact"></div>
+          </div>
+        </div>
+        <div class="footer-base">
+          <span>
+            ©
+            <span id="year"></span>
+            Elevate Workforce Solutions. All rights reserved.
+          </span>
+          <div>
+            <a href="/privacy">Privacy Policy</a>
+            <a href="/terms">Terms &amp; Conditions</a>
+            <a href="/admin/login">Admin login</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <div id="toasts" role="status" aria-live="polite"></div>
+    <dialog id="modal" aria-labelledby="modal-title"></dialog>
+    <noscript>Please enable JavaScript to search jobs, register and apply.</noscript>
+  </body>
+</html>

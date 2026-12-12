@@ -1,0 +1,13 @@
+import { Router } from 'express';
+import { limit, requireRole } from '../middleware/security.js';
+import { upload } from '../services/files.js';
+import * as c from '../controllers/applicationController.js';
+const router = Router();
+router.use(requireRole());
+router.post('/', requireRole('seeker'), limit(45), upload.single('resume'), c.apply);
+router.get('/', c.list);
+router.get('/report.csv', requireRole('admin'), c.report);
+router.get('/:id', c.detail);
+router.patch('/:id', requireRole('employer'), c.changeStatus);
+router.post('/:id/message', requireRole('employer'), limit(60), c.message);
+export default router;

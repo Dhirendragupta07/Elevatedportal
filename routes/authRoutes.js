@@ -1,0 +1,12 @@
+import { Router } from 'express';
+import { limit, requireRole } from '../middleware/security.js';
+import * as c from '../controllers/authController.js';
+const router = Router();
+router.post('/register', limit(15), c.register);
+router.post('/login', limit(35), c.login);
+router.post('/logout', c.logout);
+router.post('/forgot', limit(5), c.forgot);
+router.post('/reset', limit(8), c.reset);
+router.put('/password', requireRole(), limit(10), c.change);
+router.put('/preferences', requireRole(), c.preference);
+export default router;

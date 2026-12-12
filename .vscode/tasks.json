@@ -1,0 +1,9 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label":"Elevate: Create local configuration","type":"npm","script":"env:init","problemMatcher":[]},
+    {"label":"Elevate: Initialize MySQL schema","type":"npm","script":"db:init","problemMatcher":[]},
+    {"label":"Elevate: Seed an empty development database","type":"npm","script":"db:seed","problemMatcher":[]},
+    {"label":"Elevate: Run tests","type":"npm","script":"test","group":"test","problemMatcher":[]}
+  ]
+}
